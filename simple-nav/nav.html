@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* a 是行内元素, 行内元素不可以直接设置宽高 */
+      a {
+        /* 需要设置宽高, 还需要一行显示多个, 这是 行内块 */
+        display: inline-block;
+        width: 80px;
+        height: 50px;
+
+        background-color: #ff0000;
+        color: white;
+        text-decoration: none;
+
+        /* 内部文字水平居中 */
+        text-align: center;
+        /* 内部文字垂直居中 */
+        line-height: 50px;
+      }
+
+      a:hover {
+        background-color: #ffa500;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#">导航 1</a>
+    <a href="#">导航 2</a>
+    <a href="#">导航 3</a>
+    <a href="#">导航 4</a>
+    <a href="#">导航 5</a>
+  </body>
+</html>
