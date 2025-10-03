@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .header {
+        height: 40px;
+        background-color: #333;
+      }
+
+      .nav {
+        width: 800px;
+        height: 100px;
+        background-color: #ffc0cb;
+        margin: 0 auto;
+      }
+
+      .banner {
+        width: 800px;
+        height: 460px;
+        background-color: yellow;
+        margin: 0 auto;
+      }
+      .left {
+        width: 150px;
+        height: 460px;
+        background-color: #ffa500;
+        float: left;
+      }
+      .right {
+        width: 650px;
+        height: 460px;
+        background-color: #87ceeb;
+        /* 因为 left right 都是块级元素, 独占一行, 所以 right 跑到下面一行去了, 用 float: right 来, 让左往左浮动 */
+        float: right;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 布局流程, 从上往下, 从外往内 -->
+    <!-- 网页的头部 -->
+    <div class="header"></div>
+    <!-- 网页的导航 -->
+    <div class="nav"></div>
+    <!-- 网页轮播图 -->
+    <div class="banner">
+      <div class="left"></div>
+      <div class="right"></div>
+    </div>
+  </body>
+</html>
