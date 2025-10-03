@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- vvv 是给移动端浏览器用的配置, 控制页面在不同设备上的缩放和显示效果
+     name = "viewport" 告诉浏览器 这是和 视口 viewport 相关的设置
+     width = device-width 把页面的宽度设置为设备屏幕的宽度, 否则, 收集浏览器会默认把页面当成很宽的桌面网页来缩小显示
+     initial-scal = 1.0 初始缩放比例式 1:1, 也就是不放大, 不缩小, 按正常大小显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 可以通过给 body 标签 设置背景颜色 完成设置浏览器的背景颜色 */
+      body {
+        background-color: #f5f5f5;
+      }
+      .box {
+        width: 234px;
+        height: 300px;
+        background-color: #fff;
+        margin: 0 auto;
+        /* 让内部的 img 和文本类型的元素水平居中 */
+        text-align: center;
+      }
+      .pic {
+        width: 160px;
+      }
+      .product {
+        font-size: 14px;
+        height: 25px;
+      }
+      .info {
+        font-size: 12px;
+        color: #cccccc;
+        height: 30px;
+      }
+      .price {
+        font-size: 14px;
+        color: #ffa500;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <img src="./img/宝石海星.png" alt="宝石海星" class="pic" />
+      <div class="product">宝石海星</div>
+      <div class="info">水系宝可梦</div>
+      <div class="price">1,999,999,999 USDT</div>
+    </div>
+  </body>
+</html>
