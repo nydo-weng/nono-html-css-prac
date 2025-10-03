@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      /* 清除标签默认的 margin 和 padding */
+      margin: 0;
+      padding: 0;
+    }
+
+    .outContainer {
+      /* 块级元素, 默认沾满一行, 可以不设置宽度 */
+      /* width: 100%; */
+      height: 40px;
+
+      /* background-color: red; */
+      border-top: 3px solid #ff8400;
+      border-bottom: 1px solid #edeef0;
+    }
+
+    /* .navItem { */
+    .outContainer a {
+      /* 后代选择器 */
+      /* a 标签是行内元素, 不能设置宽高, 转成行内块 */
+      display: inline-block;
+      /* width: 80px; */
+      height: 40px;
+
+      color: #4c4c4c;
+      text-decoration: none;
+
+      text-align: center;
+      line-height: 40px;
+
+      font-size: 12px;
+
+      /* 通过内边距设置边框与内容的间距 */
+      padding: 0px 20px;
+
+      /* border: 2px solid black; */
+      /* background-color: red; */
+    }
+
+    .navItem:hover {
+      color: #ff8400;
+      background-color: #edeef0;
+    }
+  </style>
+  <body>
+    <!-- 布局顺序: 1. 从外往内, 对同等级, 从上往下
+          对每个盒子的样式:
+              1. 宽高
+              2. 辅助的背景颜色
+              3. 盒子模型的部分: border, padding, margin
+              4. 其它样式: color, font-, text- -->
+    <div class="outContainer">
+      <!-- 行内块如果换行 中间 默认 加空格 -->
+      <!-- 导航文字增加? 文字放不下 默认特性, 自动折行  -->
+      <!-- 如果给 a 标签不设置宽度, 宽度由内容撑开, 但是文字没有分隔 -->
+      <!-- 通过加 padding 左右 解决 -->
+      <a href="#" class="navItem">新浪导航新浪导航新浪导航</a
+      ><a href="#" class="navItem">新浪导航</a><a href="#" class="navItem">新浪导航</a
+      ><a href="#" class="navItem">新浪导航</a>
+    </div>
+  </body>
+</html>
